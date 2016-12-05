@@ -37,7 +37,7 @@ Example:
 'a11' : 'sudo apt-get YOUR_PACKAGE'
 `
 
-here **'a11'** is the key that the script will search for please note that the number 11 is the 11th option in the puppet-apt-list.
+here **'a11'** is the key that the script will search for, please note that the number **11** is the 11th option in the puppet-apt-list.
 
 
 ## Why a before the number ?
